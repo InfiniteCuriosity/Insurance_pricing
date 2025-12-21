@@ -1,4 +1,4 @@
-[table1.csv](https://github.com/user-attachments/files/24281331/table1.csv)# How the NumericEnsembles package beat four Kaggle data science competitions
+# How the NumericEnsembles package beat four Kaggle data science competitions
 
 # Abstract:
 The Insurance data set has been used multiple times in data science competitions. The NumericEnsembles package was used to analyze the Insurance data set, and compare the results to the top scores in four separate Kaggle data science competitions. The goal is to find the model with the lowest root mean squared error (RMSE) when measuring charges in the Insurance data set. The model with the lowest RMSE returned by the NumericEnsembles package had an RMSE of 84.2009 (95% CI: 77.0765, 91.3253), and a total of 16 models from the NumericEnsembles package had a lower RMSE than the winning score in the four Kaggle competitions (4725.21766, 2167.23276, 4774.06854, and 4217.16664). The reasons the NumericEnsembles package had a lower score than the best score in four Kaggle competitions will be discussed.
