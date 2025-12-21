@@ -58,6 +58,12 @@ This:
 
 As the plot above shows, all of the features are correlated at a value of 0.30 or less, so there is no strong correlation in the original data set.
 
+## D. Histograms of each numeric column:
+
+![Histograms of the numeric columns](https://github.com/InfiniteCuriosity/Insurance_pricing/blob/images/histograms.png)
+
+The plot (above) shows histograms for age, bmi, children, and y (the charges), as follows: a. There are more people age 18 and 19 in the sample than any other individual age group. b. The number of people is approximately equal from age 20 to 55, at which point the number falls off and never goes back up. c. The histogram for bmi is roughly normally distributed, with the majority falling between 25 to 35. However, there are still a number of people in the data set with bmi values over 40. d. The histogram for children shows the most common value is 0 children, and the most with five children. e. The histogram for charges shows the largest cluster is below 20,000, but there are many charges between 20,000 and 40,000, with other charges over 50,000.
+
 # Model building
 
 ### Function call (replace with your function call):
