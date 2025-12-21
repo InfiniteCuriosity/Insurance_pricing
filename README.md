@@ -52,6 +52,8 @@ It is notable that the mean and median bmi in the data set are both above 30, bu
 
 ## C. Correlation of the original Insurance data
 
+This:
+
 ![Correlation of the data as circles and colors](images/Correlation_of_the_data_as_circles_and_colors.png)
 
 As the plot above shows, all of the features are correlated at a value of 0.30 or less, so there is no strong correlation in the original data set.
