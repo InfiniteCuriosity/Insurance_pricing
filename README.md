@@ -6,10 +6,14 @@ The Insurance data set has been used multiple times in data science competitions
 The NumericEnsembles package also tests for overfitting, and the model with the lowest RMSE had an overfitting value of 1.108 and a standard deviation of 0.0813.
 
 # Introduction
+The issue with the Insurance data set is to accurately predict expenses, given the data.
 
-# Statement of the problem from the customer's perspective
+Many organizations face similar issues every single day. They want to predict losses, so they want to predict the loss with the highest degree of accuracy. The more accurate the prediction, the more money is saved and the better they can help their customers. An optimal solution here can help a company save money and time, and provide better service to its customers. On the other hand, a poor quality result will cost money, and possibly customers.
 
 # Literature review/summary, history of previous results
+The Insurance data set first appears in the book, Machine Learning with R, by Brian Lantz. The original data may be found here: https://github.com/PacktPublishing/Machine-Learning-with-R-Third-Edition/blob/master/Chapter06/insurance.csv
+
+The data has been used many times and we will see how our results using NumericEnsembles compare to the results from four Kaggle competitions.
 
 # The goal of this investigation
 
