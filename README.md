@@ -80,33 +80,33 @@ The box plots of the data show age and number of children do not have outliers, 
 
 There is no immediate pattern regarding age or sex, but all the bmi values are above 30.0, and all are smokers. This leads to the question about the highest charges. Here are the 25 highest charges in the Insurance data set, in descending order of charges:
 
-|   age  |  sex  |  bmi | children | smoker  |  region | charges|
-|----|--------|--------|--------|--------|--------|--------|--------|
-| 54 | female | 47.410 |0 | yes | southeast  | 63770.43|
-| 45 | male | 30.360 | 0 | yes | southeast 62592.87|
-| 52 | male | 34.485 | 3 | yes | northwest | 60021.40|
-| 31 | female | 38.095 | 1 | yes | northeast | 58571.07|
-| 33 | female |35.530 | 0 | yes | northwest | 55135.40|
-| 60 | male | 32.800 | 0 | yes | southwest | 52590.83|
-| 28 | male | 36.400 | 1 | yes | southwest | 51194.56|
-| 64 | male | 36.960 |2 | yes | southeast |49577.66|
-| 59 | male | 41.140 | 1 | yes | southeast | 48970.25|
-| 44 | female | 38.060 | 0 | yes | southeast | 48885.14|
-| 63 | female | 37.700 | 0 | yes | southwest | 48824.45|
-| 57 | male | 42.130 | 1| yes |southeast | 48675.52|
-| 60 | male | 40.920| 0 | yes | southeast | 48673.56|
-| 54 | male | 40.565 | 3 | yes | northeast | 48549.18|
-| 61 | female | 36.385 | 1 | yes | northeast | 48517.56|
-| 60 | male | 39.900 | 0 | yes | southwest |48173.36|
-| 64 | female | 33.800 | 1 | yes | southwest | 47928.03|
-| 59 | female | 36.765 | 1 | yes | northeast | 47896.79|
-| 58 | male | 36.955 | 2 | yes | northwest | 47496.49|
-| 51 | male | 42.900 | 2 | yes | southeast | 47462.89|
-| 61 | male | 36.300 | 1 | yes | southwest | 47403.88|
-| 63 | female | 32.200 | 2 | yes | southwest | 47305.31|
-| 64 | female | 31.300 | 2 | yes | southwest | 47291.06|
-| 52 | male | 41.800 | 2| yes | southeast | 47269.85|
-| 63 | male | 35.090 | 0 | yes | southeast | 47055.53|
+| age |   sex  |  bmi   |children| smoker |   region  | charges |
+|-----|--------|--------|--------|--------|-----------|---------|
+|  54 | female | 47.410 |   0    | yes    | southeast | 63770.43|
+|  45 | male   | 30.360 |   0    | yes    | southeast | 62592.87|
+|  52 | male   | 34.485 |   3    | yes    | northwest | 60021.40|
+|  31 | female | 38.095 |   1    | yes    | northeast | 58571.07|
+|  33 | female | 35.530 |   0    | yes    | northwest | 55135.40|
+|  60 | male   | 32.800 |   0    | yes    | southwest | 52590.83|
+|  28 | male   | 36.400 |   1    | yes    | southwest | 51194.56|
+|  64 | male   | 36.960 |   2    | yes    | southeast | 49577.66|
+|  59 | male   | 41.140 |   1    | yes    | southeast | 48970.25|
+|  44 | female | 38.060 |   0    | yes    | southeast | 48885.14|
+|  63 | female | 37.700 |   0    | yes    | southwest | 48824.45|
+|  57 | male   | 42.130 |   1    | yes    | southeast | 48675.52|
+|  60 | male   | 40.920 |   0    | yes    | southeast | 48673.56|
+|  54 | male   | 40.565 |   3    | yes    | northeast | 48549.18|
+|  61 | female | 36.385 |   1    | yes    | northeast | 48517.56|
+|  60 | male   | 39.900 |   0    | yes    | southwest | 48173.36|
+|  64 | female | 33.800 |   1    | yes    | southwest | 47928.03|
+|  59 | female | 36.765 |   1    | yes    | northeast | 47896.79|
+|  58 | male   | 36.955 |   2    | yes    | northwest | 47496.49|
+|  51 | male   | 42.900 |   2    | yes    | southeast | 47462.89|
+|  61 | male   | 36.300 |   1    | yes    | southwest | 47403.88|
+|  63 | female | 32.200 |   2    | yes    | southwest | 47305.31|
+|  64 | female | 31.300 |   2    | yes    | southwest | 47291.06|
+|  52 | male   | 41.800 |   2    | yes    | southeast | 47269.85|
+|  63 | male   | 35.090 |   0    | yes    | southeast | 47055.53|
 
 
 
