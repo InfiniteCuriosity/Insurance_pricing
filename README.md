@@ -74,6 +74,12 @@ The graph shows three plots, as follows: a. Age. Charges (y-axis) go up as age (
 
 The box plots of the data show age and number of children do not have outliers, but bmi and charges have values outside of the box (Q1 to Q3). We will look at what most strongly predicts those charges in section five of this report.
 
+## G. Outlier analysis
+
+![Outlier plot](https://github.com/InfiniteCuriosity/Insurance_pricing/blob/images/cooks_distance_plot.png)
+
+This is the data for the five highest outliers:
+
 
 # Model building
 
