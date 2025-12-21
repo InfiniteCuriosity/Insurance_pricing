@@ -15,45 +15,40 @@ The Insurance data set first appears in the book, Machine Learning with R, by Br
 
 The data has been used many times and we will see how our results using NumericEnsembles compare to the results from four Kaggle competitions.
 
-# The goal of this investigation
-
-# Original source of the data
-
 # Exploratory Data Analysis
 
-1.  Head of the data (put Head of Data report here)
+1.  Head of the data. The first five rows of the data are:
 
-2.  Discussion of head of the data
+## A. Head of the data
 
-3.  Boxplots of numeric values (put plot here)
+The first five rows of the original data set are:
 
-4.  Discussion of Boxplots
+| 1   | age | sex    | bmi  | children | smoker | region    | expenses |
+|-----|-----|--------|------|----------|--------|-----------|----------|
+| 2   | 19  | female | 27.9 | 0        | yes    | southwest | 16884.92 |
+| 3   | 18  | male   | 33.8 | 1        | no     | southeast | 1725.55  |
+| 4   | 28  | male   | 33.0 | 3        | no     | southeast | 4449.46  |
+| 5   | 33  | male   | 22.7 | 0        | no     | northwest | 21984.47 |
+| 6   | 32  | male   | 28.9 | 0        | no     | northwest | 3866.86  |
 
-5.  Cook's D Bar Plot (put plot here)
+We can see the data has eight columns: Row number, age, sex, bmi (body mass index), smoker (yes or no), region, and expenses.
 
-6.  Discussion of Cook's D Bar Plot
+The NumericEnsembles package has features to optimize the data set. One of the features allows the user to optimize the columns that are used in the analysis. The method used in this analysis is BIC Forward. This results in the following four columns being used in the analysis: Age, bmi, children and expenses. All rows are kept in the analysis.
 
-7.  Outliers in the data
+## B. Data summary
 
-8.  Discussion of outliers in the data
+|        | age    | bmi     | children | expenses   |
+|--------|--------|---------|----------|------------|
+| Min.   | 18     | 15.96   | 0        | 1121.8739  |
+| 1st Qu | 27     | 26.2963 | 0        | 4740.2872  |
+| Median | 39     | 30.4    | 1        | 9382.033   |
+| Mean   | 39.207 | 30.6634 | 1.0949   | 13270.4223 |
+| 3rd Qu | 51     | 34.6938 | 2        | 16639.9125 |
+| Max.   | 64     | 53.13   | 5        | 63770.428  |
 
-9.  Histograms of each numeric column (put plot here)
+: Data summary of the Insurance data set
 
-10. Discussion of histograms of each numeric column
-
-11. y (target) vs each predictor (put plot)
-
-12. Discussion of y (target) vs each predictor
-
-13. Correlation plot of the numeric data as circles and colors
-
-14. Correlation plot of the numeric data as numbers and colors
-
-15. Correlation of the data (report)
-
-16. Discussion of correlation of the data (report and charts)
-
-17. VIF report
+It is notable that the mean and median bmi in the data set are both above 30, but the median and mean expenses differ by several thousand dollars.
 
 # Model building
 
