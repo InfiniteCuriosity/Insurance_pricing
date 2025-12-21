@@ -70,6 +70,11 @@ The plot (above) shows histograms for age, bmi, children, and y (the charges), a
 
 The graph shows three plots, as follows: a. Age. Charges (y-axis) go up as age (x-axis) goes up. b. BMI. Charges (y-axis) are highest for people with BMI above 30 (x-axis). c. Children. The charges (y-axis) go down as the number of children (x-axis) goes up. However, two of the highest charges are for people with 0 children.
 
+## F. Boxplots of the numeric data![Boxplots of the numeric columns](https://github.com/InfiniteCuriosity/Insurance_pricing/blob/images/boxplots.png)
+
+The box plots of the data show age and number of children do not have outliers, but bmi and charges have values outside of the box (Q1 to Q3). We will look at what most strongly predicts those charges in section five of this report.
+
+
 # Model building
 
 ### Function call (replace with your function call):
