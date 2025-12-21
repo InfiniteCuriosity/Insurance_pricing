@@ -80,32 +80,13 @@ The box plots of the data show age and number of children do not have outliers, 
 
 There is no immediate pattern regarding age or sex, but all the bmi values are above 30.0, and all are smokers. This leads to the question about the highest charges. Here are the 25 highest charges in the Insurance data set, in descending order of charges:
 
-   age    sex    bmi children smoker    region  charges
-1   54 female 47.410        0    yes southeast 63770.43
-2   45   male 30.360        0    yes southeast 62592.87
-3   52   male 34.485        3    yes northwest 60021.40
-4   31 female 38.095        1    yes northeast 58571.07
-5   33 female 35.530        0    yes northwest 55135.40
-6   60   male 32.800        0    yes southwest 52590.83
-7   28   male 36.400        1    yes southwest 51194.56
-8   64   male 36.960        2    yes southeast 49577.66
-9   59   male 41.140        1    yes southeast 48970.25
-10  44 female 38.060        0    yes southeast 48885.14
-11  63 female 37.700        0    yes southwest 48824.45
-12  57   male 42.130        1    yes southeast 48675.52
-13  60   male 40.920        0    yes southeast 48673.56
-14  54   male 40.565        3    yes northeast 48549.18
-15  61 female 36.385        1    yes northeast 48517.56
-16  60   male 39.900        0    yes southwest 48173.36
-17  64 female 33.800        1    yes southwest 47928.03
-18  59 female 36.765        1    yes northeast 47896.79
-19  58   male 36.955        2    yes northwest 47496.49
-20  51   male 42.900        2    yes southeast 47462.89
-21  61   male 36.300        1    yes southwest 47403.88
-22  63 female 32.200        2    yes southwest 47305.31
-23  64 female 31.300        2    yes southwest 47291.06
-24  52   male 41.800        2    yes southeast 47269.85
-25  63   male 35.090        0    yes southeast 47055.53
+c(54, 45, 52, 31, 33, 60, 28, 64, 59, 44, 63, 57, 60, 54, 61, 60, 64, 59, 58, 51, 61, 63, 64, 52, 63)
+c("female", "male", "male", "female", "female", "male", "male", "male", "male", "female", "female", "male", "male", "male", "female", "male", "female", "female", "male", "male", "male", "female", "female", "male", "male")
+c(47.41, 30.36, 34.485, 38.095, 35.53, 32.8, 36.4, 36.96, 41.14, 38.06, 37.7, 42.13, 40.92, 40.565, 36.385, 39.9, 33.8, 36.765, 36.955, 42.9, 36.3, 32.2, 31.3, 41.8, 35.09)
+c(0, 0, 3, 1, 0, 0, 1, 2, 1, 0, 0, 1, 0, 3, 1, 0, 1, 1, 2, 2, 1, 2, 2, 2, 0)
+c("yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes")
+c("southeast", "southeast", "northwest", "northeast", "northwest", "southwest", "southwest", "southeast", "southeast", "southeast", "southwest", "southeast", "southeast", "northeast", "northeast", "southwest", "southwest", "northeast", "northwest", "southeast", "southwest", "southwest", "southwest", "southeast", "southeast")
+c(63770.42801, 62592.87309, 60021.39897, 58571.07448, 55135.40209, 52590.82939, 51194.55914, 49577.6624, 48970.2476, 48885.13561, 48824.45, 48675.5177, 48673.5588, 48549.17835, 48517.56315, 48173.361, 47928.03, 47896.79135, 47496.49445, 47462.894, 47403.88, 47305.305, 47291.055, 47269.854, 47055.5321)
 
 From this it can be clearly seen that all 25 individuals are smokers, and have a bmi over 30.0.
 
