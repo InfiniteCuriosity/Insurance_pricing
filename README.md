@@ -106,11 +106,7 @@ There is no immediate pattern regarding age or sex, but all the bmi values are a
 |  52 | male   | 41.800 |   2    | yes    | southeast | 47269.85|
 |  63 | male   | 35.090 |   0    | yes    | southeast | 47055.53|
 
-
-
-
-
-From this it can be clearly seen that all 25 individuals are smokers, and have a bmi over 30.0.
+From this it can be clearly seen that all 25 individuals with the highest charges are smokers, and have a bmi over 30.0. There is no other characteristic on the table that is common to all subjects.
 
 # 4. Four separate Kaggle Competition results as a baseline
 
@@ -150,12 +146,7 @@ Numeric(data = Insurance,
         validation_amount = 0.20)
 ```
 
-Discussion of function call here. (For example, the code above randomly
-resamples the data 25 times, saves all trained models and plots, and
-uses data reduction method = 1, and sets train = 0.60, test = 0.20,
-validation = 0.20, you might want to discuss other aspects of the
-function call. For example, the function call does not set a seed, so
-the results are random.)
+Discussion of function call.
 
 ### **List of models (individual models first):**
 
@@ -477,36 +468,37 @@ ensemble_xgb_model_validation <- xgboost::xgb.train(data = ensemble_xgb_train, m
 
 # Model evaluations
 
-1.  Accuracy and standard deviation of the root mean squared error of
-    all models (put model accuracy barchart here)
+1.  Accuracy and standard deviation of the root mean squared error of all models
 
-2.  Accuracy (choose fixed or free scales) by resample and model here
+   ![Accuracy_barchart](https://github.com/InfiniteCuriosity/Insurance_pricing/blob/images/accuracy_barchart.png)
 
-3.  Mean bias barchart
+3.  Accuracy (choose fixed or free scales) by resample and model here
 
-4.  Bias plot
+4.  Mean bias barchart
 
-5.  Duration barchart
+5.  Bias plot
 
-6.  Head of the ensemble (report)
+6.  Duration barchart
 
-7.  Overfitting (Holdout RMSE / Train RMSE) barchart (measures
+7.  Head of the ensemble (report)
+
+8.  Overfitting (Holdout RMSE / Train RMSE) barchart (measures
     reproducibility)
 
-8.  Overfitting (Holdout RMSE / Train RMSE) by model and resample
+9.  Overfitting (Holdout RMSE / Train RMSE) by model and resample
     (choose fixed or free scales)
 
-9.  Kolomogorov-Smirnov test barchart
+10.  Kolomogorov-Smirnov test barchart
 
-10. t-test bar chart
+11. t-test bar chart
 
-11. Train vs holdout by model and resample (choose fixed or free scales)
+12. Train vs holdout by model and resample (choose fixed or free scales)
 
-12. Summary report
+13. Summary report
 
-13. Ensemble Correlation report
+14. Ensemble Correlation report
 
-14. Head of ensemble report
+15. Head of ensemble report
 
 # Final model selection
 
