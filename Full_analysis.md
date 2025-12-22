@@ -8,7 +8,7 @@ The NumericEnsembles package also tests for overfitting, and the model with the 
 # Introduction
 The issue with the Insurance data set is to accurately predict expenses, given the data.
 
-Many organizations face similar issues every single day. They want to predict losses, so they want to predict the loss with the highest degree of accuracy. The more accurate the prediction, the more money is saved and the better they can help their customers. An optimal solution here can help a company save money and time, and provide better service to its customers. On the other hand, a poor quality result will cost money, and possibly customers.
+Many organizations face similar issues with price modeling and prediction every single day. They want to predict losses with the highest degree of accuracy. The more accurate the prediction, the more money is saved and the better they can help their customers. An optimal solution here can help a company save money and time, and provide better service to its customers. On the other hand, a poor quality result will cost money, and possibly customers.
 
 # Literature review/summary, history of previous results
 The Insurance data set first appears in the book, Machine Learning with R, by Brian Lantz. The original data may be found here: https://github.com/PacktPublishing/Machine-Learning-with-R-Third-Edition/blob/master/Chapter06/insurance.csv
