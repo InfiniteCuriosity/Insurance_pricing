@@ -15,7 +15,22 @@ The Insurance data set first appears in the book, Machine Learning with R, by Br
 
 The data has been used many times and we will see how our results using NumericEnsembles compare to the results from four Kaggle competitions.
 
-1.  Head of the data. The first five rows of the data are:
+1.  Head of the data. The first ten rows of the data are:
+
+| age |  sex   |  bmi   | children | smoker |  region   |  charges  |
+|:---:|:------:|:------:|:--------:|:------:|:---------:|:---------:|
+| 19  | female | 27.900 |    0     |  yes   | southwest | 16884.924 |
+| 18  |  male  | 33.770 |    1     |   no   | southeast | 1725.552  |
+| 28  |  male  | 33.000 |    3     |   no   | southeast | 4449.462  |
+| 33  |  male  | 22.705 |    0     |   no   | northwest | 21984.471 |
+| 32  |  male  | 28.880 |    0     |   no   | northwest | 3866.855  |
+| 31  | female | 25.740 |    0     |   no   | southeast | 3756.622  |
+| 46  | female | 33.440 |    1     |   no   | southeast | 8240.590  |
+| 37  | female | 27.740 |    3     |   no   | northwest | 7281.506  |
+| 37  |  male  | 29.830 |    2     |   no   | northeast | 6406.411  |
+| 60  | female | 25.840 |    0     |   no   | northwest | 28923.137 |
+
+ 
 
 ## A. Head of the data
 
