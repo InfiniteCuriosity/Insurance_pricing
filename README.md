@@ -123,242 +123,27 @@ From this it can be clearly seen that all 25 individuals are smokers, and have a
 
 We will use the results of these four competitions on the Insurance data set to compare the results we get using the NumericEnsembles package.
 
-<div class="row"><div class="col-md-12"><div class="panel panel-success"><div class="panel-heading "><h3 class="panel-title">HTML Table Preview</h3></div>
-<table border=1 class="table table-striped table-bordered table-hover table-condensed">
-<thead><tr><th title="Field #1">age</th>
-<th title="Field #2">sex</th>
-<th title="Field #3">bmi</th>
-<th title="Field #4">children</th>
-<th title="Field #5">smoker</th>
-<th title="Field #6">region</th>
-<th title="Field #7">charges</th>
-</tr></thead>
-<tbody><tr><td align="right">54</td>
-<td>female</td>
-<td align="right">47.410</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">63770.42801</td>
-</tr>
-<tr><td align="right">45</td>
-<td>male</td>
-<td align="right">30.360</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">62592.87309</td>
-</tr>
-<tr><td align="right">52</td>
-<td>male</td>
-<td align="right">34.485</td>
-<td align="right">3</td>
-<td>yes</td>
-<td>northwest</td>
-<td align="right">60021.39897</td>
-</tr>
-<tr><td align="right">31</td>
-<td>female</td>
-<td align="right">38.095</td>
-<td align="right">1</td>
-<td>yes</td>
-<td>northeast</td>
-<td align="right">58571.07448</td>
-</tr>
-<tr><td align="right">33</td>
-<td>female</td>
-<td align="right">35.530</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>northwest</td>
-<td align="right">55135.40209</td>
-</tr>
-<tr><td align="right">60</td>
-<td>male</td>
-<td align="right">32.800</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>southwest</td>
-<td align="right">52590.82939</td>
-</tr>
-<tr><td align="right">28</td>
-<td>male</td>
-<td align="right">36.400</td>
-<td align="right">1</td>
-<td>yes</td>
-<td>southwest</td>
-<td align="right">51194.55914</td>
-</tr>
-<tr><td align="right">64</td>
-<td>male</td>
-<td align="right">36.960</td>
-<td align="right">2</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">49577.66240</td>
-</tr>
-<tr><td align="right">59</td>
-<td>male</td>
-<td align="right">41.140</td>
-<td align="right">1</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">48970.24760</td>
-</tr>
-<tr><td align="right">44</td>
-<td>female</td>
-<td align="right">38.060</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">48885.13561</td>
-</tr>
-<tr><td align="right">63</td>
-<td>female</td>
-<td align="right">37.700</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>southwest</td>
-<td align="right">48824.45000</td>
-</tr>
-<tr><td align="right">57</td>
-<td>male</td>
-<td align="right">42.130</td>
-<td align="right">1</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">48675.51770</td>
-</tr>
-<tr><td align="right">60</td>
-<td>male</td>
-<td align="right">40.920</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">48673.55880</td>
-</tr>
-<tr><td align="right">54</td>
-<td>male</td>
-<td align="right">40.565</td>
-<td align="right">3</td>
-<td>yes</td>
-<td>northeast</td>
-<td align="right">48549.17835</td>
-</tr>
-<tr><td align="right">61</td>
-<td>female</td>
-<td align="right">36.385</td>
-<td align="right">1</td>
-<td>yes</td>
-<td>northeast</td>
-<td align="right">48517.56315</td>
-</tr>
-<tr><td align="right">60</td>
-<td>male</td>
-<td align="right">39.900</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>southwest</td>
-<td align="right">48173.36100</td>
-</tr>
-<tr><td align="right">64</td>
-<td>female</td>
-<td align="right">33.800</td>
-<td align="right">1</td>
-<td>yes</td>
-<td>southwest</td>
-<td align="right">47928.03000</td>
-</tr>
-<tr><td align="right">59</td>
-<td>female</td>
-<td align="right">36.765</td>
-<td align="right">1</td>
-<td>yes</td>
-<td>northeast</td>
-<td align="right">47896.79135</td>
-</tr>
-<tr><td align="right">58</td>
-<td>male</td>
-<td align="right">36.955</td>
-<td align="right">2</td>
-<td>yes</td>
-<td>northwest</td>
-<td align="right">47496.49445</td>
-</tr>
-<tr><td align="right">51</td>
-<td>male</td>
-<td align="right">42.900</td>
-<td align="right">2</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">47462.89400</td>
-</tr>
-<tr><td align="right">61</td>
-<td>male</td>
-<td align="right">36.300</td>
-<td align="right">1</td>
-<td>yes</td>
-<td>southwest</td>
-<td align="right">47403.88000</td>
-</tr>
-<tr><td align="right">63</td>
-<td>female</td>
-<td align="right">32.200</td>
-<td align="right">2</td>
-<td>yes</td>
-<td>southwest</td>
-<td align="right">47305.30500</td>
-</tr>
-<tr><td align="right">64</td>
-<td>female</td>
-<td align="right">31.300</td>
-<td align="right">2</td>
-<td>yes</td>
-<td>southwest</td>
-<td align="right">47291.05500</td>
-</tr>
-<tr><td align="right">52</td>
-<td>male</td>
-<td align="right">41.800</td>
-<td align="right">2</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">47269.85400</td>
-</tr>
-<tr><td align="right">63</td>
-<td>male</td>
-<td align="right">35.090</td>
-<td align="right">0</td>
-<td>yes</td>
-<td>southeast</td>
-<td align="right">47055.53210</td>
-</tr>
-</tbody></table>
-</div></div></div>
-
-
-
-
 # Model building
 
-### Function call (replace with your function call):
+### Function call:
 
 ```         
 library(NumericEnsembles)
-Numeric(data = MASS::Boston,
-        colnum = 14,
+Numeric(data = Insurance,
+        colnum = 7,
         numresamples = 25,
         remove_VIF_above = 5.00,
-        remove_data_correlations_greater_thank = 0.99,
+        remove_data_correlations_greater_than = 0.99,
         remove_ensemble_correlations_greater_than = 1.00,
         scale_all_predictors_in_data = "N",
-        data_reduction_method = 1,
+        data_reduction_method = 0,
         ensemble_reduction_method = 0,
-        how_to_handle_strings = 0,
+        how_to_handle_strings = 1,
         predict_on_new_data = "N",
-        save_all_trained_models = "N",
+        save_all_trained_models = "Y",
+        stratified_random_sampling = "N",
         set_seed = "N",
-        save_all_plots = "N",
+        save_all_plots = "Y",
         use_parallel = "Y",
         train_amount = 0.60,
         test_amount = 0.20,
