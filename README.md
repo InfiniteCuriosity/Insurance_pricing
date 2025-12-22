@@ -15,8 +15,6 @@ The Insurance data set first appears in the book, Machine Learning with R, by Br
 
 The data has been used many times and we will see how our results using NumericEnsembles compare to the results from four Kaggle competitions.
 
-# Exploratory Data Analysis
-
 1.  Head of the data. The first five rows of the data are:
 
 ## A. Head of the data
